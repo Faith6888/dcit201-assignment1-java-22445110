@@ -1,3 +1,6 @@
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 2
 public class VehicleTest {
     public static void main(String[] args){
         Trotro tr1 = new Trotro("GR-1234-56", 5, 10.0, "Spintex - Accra Mall");

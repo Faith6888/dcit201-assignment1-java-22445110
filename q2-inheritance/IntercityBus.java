@@ -1,3 +1,6 @@
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 2
 public class IntercityBus extends Vehicle{
     private String company;
 
