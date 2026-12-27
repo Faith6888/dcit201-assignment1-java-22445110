@@ -1,4 +1,6 @@
-
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 4
 public class NotificationTest {
     public static void main(String[] args) {
         String longMessage = "Lectures resume on Monday. ".repeat(8);

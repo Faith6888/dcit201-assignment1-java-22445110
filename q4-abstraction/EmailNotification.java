@@ -1,4 +1,6 @@
-
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 4
 public class EmailNotification extends Notification implements Schedulable {
 
     public EmailNotification(String recipient, String message) {
