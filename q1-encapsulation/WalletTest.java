@@ -1,4 +1,6 @@
-
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 1
 
 public class WalletTest {
     public static void main(String [] args){
