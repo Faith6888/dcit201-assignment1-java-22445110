@@ -2,6 +2,92 @@ Student Name - Faith Haruna
 
 Student ID - 22445110
 
+The link for the repository:
+https://github.com/Faith6888/dcit201-assignment1-java-22445110
+
+**The output for Question 1(Encapsulation)**
+```
+Valid deposit of 8000: true
+Invalid deposit of -100: false
+A withdrawal made with a wrong pin: false
+Withdraw 1000: true
+Transfer 600 to John: true
+The second person withdraws 900 (this is more than the available balance):false
+The first person withdraws 4000(past the given daily limit): false
+Change PIN: true
+Caught : Phone number must be 10 digits starting with 0
+Faith (024****511): GHS 6400.00
+John (023****111): GHS 600.00
+```
+
+**The output for Question 2 - Inheritance**
+```
+Registration: GR-1234-56| Capacity: 5Route: Spintex - Accra Mall
+The fare for 20km is GHS 26.00
+Registration: GT-5678-90| Capacity: 4A/C: Yes
+The fare for 20km is GHS 54.00
+Registration: AS-2468-10| Capacity: 60Company: STC
+The fare for 20km is GHS 50.00
+Registration: GW-6932-89| Capacity: 15Company: VIP LTWifi: Yes
+The fare for 20km is GHS 90.00
+```
+
+**The output for Question 3 - Polymorphism**
+```
+0000 | Faith | Salaried | GHS4000.00
+0001 | John | Hourly | GHS2250.00
+0002 | Valerie | Commission | GHS3500.00
+0003 | Isaiah | Intern | GHS1200.00
+Total payroll: GHS 10950.00
+Bonus (10%): GHS 225.00
+Bonus (15%): GHS 337.50
+Faith is on a fixed amount.
+John worked 150.0 hours.
+Valerie sold GHS 30000.00.
+Isaiah is on a fixed amount.
+```
+
+**The output for Question 4 - Abstraction**
+```
+SMS to 0241234567: Your quiz will be  on Friday. | Cost: GHS 0.05
+SMS to 0559876543: Lectures resume on Monday. Lec... | Cost: GHS 0.10
+Failed: Invalid Recipient 12345 (SMS)
+Email to student@st.ug.edu.gh: Your results have been release... | Cost: GHS 0.00
+Push to tok_abc12345: Class has moved to JQB 09. | Cost: GHS 0.00
+Total cost: GHS 0.15
+SMS to 0241234567 scheduled for 2027-01-11 08:00
+SMS to 0559876543 scheduled for 2027-01-11 08:00
+Email to student@st.ug.edu.gh scheduled for 2027-01-11 08:00
+```
+
+**How to run each question**
+1. Open the terminal window using the shortcut Ctrl + `.
+2. For question 1 of the assignment
+``` 
+cd q1-encapsulation
+javac (ls *.java).Name
+java WalletTest
+```
+3. For question 2 of the assignment
+```
+cd ..\q2-inheritance
+javac (ls *.java).Name
+java VehicleTest
+```
+4. For question 3 of the assignment
+```
+cd ..\q3-polymorphism
+javac (ls *.java).Name
+java PayrollTest
+```
+5. For question 4 of the assignment
+```
+cd ..\q4-abstraction
+javac (ls *.java).Name
+java NotificationTest
+```
+
+
 Question 1 (ENCAPSULATION):
 
 **1. Why there is no setBalance()**
@@ -67,3 +153,8 @@ This occurs because the class Notification is abstract and abstract classes cann
 
 **2. Why Notification is an Abstract class and Schedulable is an interface**
 Notification is an abstract class because all notifications share fields and code but each type has its own channel, recepient check and cost (each would extend and complete something from the abstract class). Schedulable is an interface because it only describes an ability. SMS and email can be scheduled but push notifications cannot, so only those two classes implement it.
+
+**DISCLOSURES**
+1. I made use of AI in order to understand how to create the repositroy for the assignment.
+2. I made use of AI when I was unable to understand a line of code or needed further clarification.
+3. I made use of AI to explain error messages where they were new to me and hard to interpret.
