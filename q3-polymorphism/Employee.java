@@ -1,4 +1,6 @@
-
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 3
 public class Employee {
     private String name;
     private String staffId;

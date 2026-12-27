@@ -1,4 +1,6 @@
-
+//Student Name - Faith Haruna
+//Student ID - 22445110
+//Question 3
 public class PayrollTest {
     public static void main(String[] args) {
         Employee salaried = new Employee("Faith", "0000", 4000);
